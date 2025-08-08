@@ -1,3 +1,7 @@
+# Data Folders
+data_orig/
+data_modified/
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
